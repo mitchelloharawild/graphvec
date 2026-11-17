@@ -2,6 +2,13 @@ url: https://pkg.mitchelloharawild.com/graphvec
 
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The graphvec hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
   params:
     bootswatch: cosmo
   includes:
